@@ -148,6 +148,7 @@ members = [
   "mdehsan873",
   "mgrdcm",
   "mgstabrani",
+  "michaelhenry",
   "mihrab34",
   "mkalioby",
   "mnislam01",

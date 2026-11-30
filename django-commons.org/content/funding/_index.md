@@ -8,10 +8,6 @@ Django Commons does not place restrictions on projects' ability to seek outside 
 
 Django Commons has an [Open Collective account](https://opencollective.com/django-commons) to allow projects to accept direct sponsors and/or fund raise for specific projects. See the [Open Collective guide](/funding/open-collective/) to get set up.
 
-## Sonar / Tidelift
-
-This is not a Django Commons integration, but community projects may be eligible for funding through [Sonar / Tidelift](https://www.sonarsource.com/open-source-maintainers/).
-
 ## Read the Docs & EthicalAds
 
 [Read the Docs](https://about.readthedocs.com/), supports integrations with [EthicalAds](https://docs.readthedocs.com/platform/stable/advertising/ethical-advertising.html), a reasonable way to include ads. As a maintainer, you can earn revenue from your project’s documentation that is hosted on Read the Docs via their [EthicalAds network](https://www.ethicalads.io/).

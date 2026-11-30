@@ -856,15 +856,16 @@ repositories = {
   }
 
   "django-dbtemplates" = {
-    description  = "Django template loader for database stored templates with extensible cache backend"
-    homepage_url = "django-dbtemplates.readthedocs.io"
-
-    allow_merge_commit  = false
-    allow_rebase_merge  = true
-    allow_squash_merge  = true
-    allow_update_branch = true
-    has_discussions     = false
-    has_wiki            = false
+    description            = "Django template loader for database stored templates with extensible cache backend"
+    homepage_url           = "https://django-dbtemplates.readthedocs.io"
+    allow_auto_merge       = true
+    allow_merge_commit     = false
+    allow_rebase_merge     = false
+    allow_squash_merge     = true
+    allow_update_branch    = true
+    delete_branch_on_merge = true
+    has_discussions        = false
+    has_wiki               = false
 
     admins = [
       "kviktor",

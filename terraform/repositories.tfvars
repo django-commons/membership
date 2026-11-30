@@ -52,15 +52,15 @@ repositories = {
   }
 
   "dj-database-url" = {
-    description                 = "Use Database URLs in your Django Application."
-    homepage_url                = "https://pypi.org/project/dj-database-url/"
-  
-    allow_merge_commit          = true # Allow merge commits on pull requests
-    allow_rebase_merge          = true # Allow rebase and merge commits on pull requests
-    allow_squash_merge          = true # Allow squash and merge commits on pull requests - Recommended
-    allow_update_branch         = true # Allow updating source branch on pull requests
-    has_discussions             = false # Enable discussions in project's repository
-    has_wiki                    = false # Enable wiki in project's repository
+    description  = "Use Database URLs in your Django Application."
+    homepage_url = "https://pypi.org/project/dj-database-url/"
+
+    allow_merge_commit  = true  # Allow merge commits on pull requests
+    allow_rebase_merge  = true  # Allow rebase and merge commits on pull requests
+    allow_squash_merge  = true  # Allow squash and merge commits on pull requests - Recommended
+    allow_update_branch = true  # Allow updating source branch on pull requests
+    has_discussions     = false # Enable discussions in project's repository
+    has_wiki            = false # Enable wiki in project's repository
     admins = [
       "mattseymour",
       "palfrey",
@@ -259,7 +259,7 @@ repositories = {
     allow_rebase_merge  = true  # Allow rebase and merge commits on pull requests
     allow_squash_merge  = true  # Allow squash and merge commits on pull requests - Recommended
     allow_update_branch = true  # Allow updating source branch on pull requests
-    has_discussions     = true # Enable discussions in project's repository
+    has_discussions     = true  # Enable discussions in project's repository
     has_wiki            = false # Enable wiki in project's repository
     admins = [
       "lorenzomorandini",
@@ -297,10 +297,10 @@ repositories = {
 
   "django-ical" = {
     description         = "iCal feeds for Django based on Django's syndication feed framework."
-    allow_merge_commit  = true # Allow merge commits on pull requests
-    allow_rebase_merge  = true # Allow rebase and merge commits on pull requests
-    allow_squash_merge  = true # Allow squash and merge commits on pull requests - Recommended
-    allow_update_branch = true # Allow updating source branch on pull requests
+    allow_merge_commit  = true  # Allow merge commits on pull requests
+    allow_rebase_merge  = true  # Allow rebase and merge commits on pull requests
+    allow_squash_merge  = true  # Allow squash and merge commits on pull requests - Recommended
+    allow_update_branch = true  # Allow updating source branch on pull requests
     has_discussions     = false # Enable discussions in project's repository
     has_projects        = false
     has_wiki            = false # Enable wiki in project's repository
@@ -308,7 +308,7 @@ repositories = {
       "aleksihakli",
     ]
     committers = []
-    members = []
+    members    = []
   }
 
   "django-simple-history" = {
@@ -397,17 +397,17 @@ repositories = {
   }
 
   "django-taggit" = {
-    description         = "Simple tagging for django"
-    homepage_url        = "https://django-taggit.readthedocs.io/"
+    description  = "Simple tagging for django"
+    homepage_url = "https://django-taggit.readthedocs.io/"
 
     allow_merge_commit  = false # Allow merge commits on pull requests
-    allow_rebase_merge  = true # Allow rebase and merge commits on pull requests
-    allow_squash_merge  = true # Allow squash and merge commits on pull requests - Recommended
-    allow_update_branch = true # Allow updating source branch on pull requests
+    allow_rebase_merge  = true  # Allow rebase and merge commits on pull requests
+    allow_squash_merge  = true  # Allow squash and merge commits on pull requests - Recommended
+    allow_update_branch = true  # Allow updating source branch on pull requests
 
-    has_discussions     = false # Enable discussions in project's repository
-    has_wiki            = false # Enable wiki in project's repository
-    has_projects        = false # Enable projects in project's repository
+    has_discussions = false # Enable discussions in project's repository
+    has_wiki        = false # Enable wiki in project's repository
+    has_projects    = false # Enable projects in project's repository
     admins = [
       "rtpg",
     ]
@@ -498,14 +498,14 @@ repositories = {
   }
 
   "django-revproxy" = {
-    description                 = "Reverse Proxy view that supports all HTTP methods, Diazo transformations and Single Sign-On."
-  
-    allow_merge_commit          = true # Allow merge commits on pull requests
-    allow_rebase_merge          = true # Allow rebase and merge commits on pull requests
-    allow_squash_merge          = true # Allow squash and merge commits on pull requests - Recommended
-    allow_update_branch         = true # Allow updating source branch on pull requests
-    has_discussions             = false # Enable discussions in project's repository
-    has_wiki                    = false # Enable wiki in project's repository
+    description = "Reverse Proxy view that supports all HTTP methods, Diazo transformations and Single Sign-On."
+
+    allow_merge_commit  = true  # Allow merge commits on pull requests
+    allow_rebase_merge  = true  # Allow rebase and merge commits on pull requests
+    allow_squash_merge  = true  # Allow squash and merge commits on pull requests - Recommended
+    allow_update_branch = true  # Allow updating source branch on pull requests
+    has_discussions     = false # Enable discussions in project's repository
+    has_wiki            = false # Enable wiki in project's repository
     admins = [
       "andruten",
     ]
@@ -535,15 +535,15 @@ repositories = {
   }
 
   "django-smart-selects" = {
-    description                 = "chained and grouped selects for django forms"
-    homepage_url                = "https://django-smart-selects.readthedocs.io/"
+    description  = "chained and grouped selects for django forms"
+    homepage_url = "https://django-smart-selects.readthedocs.io/"
 
-    allow_merge_commit          = true # Allow merge commits on pull requests
-    allow_rebase_merge          = true # Allow rebase and merge commits on pull requests
-    allow_squash_merge          = true # Allow squash and merge commits on pull requests - Recommended
-    allow_update_branch         = true # Allow updating source branch on pull requests
-    has_discussions             = false # Enable discussions in project's repository
-    has_wiki                    = false # Enable wiki in project's repository
+    allow_merge_commit  = true  # Allow merge commits on pull requests
+    allow_rebase_merge  = true  # Allow rebase and merge commits on pull requests
+    allow_squash_merge  = true  # Allow squash and merge commits on pull requests - Recommended
+    allow_update_branch = true  # Allow updating source branch on pull requests
+    has_discussions     = false # Enable discussions in project's repository
+    has_wiki            = false # Enable wiki in project's repository
     admins = [
       "manelclos",
     ]
@@ -554,18 +554,18 @@ repositories = {
   }
 
   "django-sortedm2m" = {
-    description = "A transparent sorted ManyToMany field for django."
+    description  = "A transparent sorted ManyToMany field for django."
     homepage_url = "https://pypi.org/project/django-sortedm2m/"
-  
+
     allow_auto_merge       = false
-    allow_merge_commit = false # Allow merge commits on pull requests
-    allow_rebase_merge = true # Allow rebase and merge commits on pull requests
-    allow_squash_merge = true # Allow squash and merge commits on pull requests - Recommended
-    allow_update_branch = true # Allow updating source branch on pull requests
+    allow_merge_commit     = false # Allow merge commits on pull requests
+    allow_rebase_merge     = true  # Allow rebase and merge commits on pull requests
+    allow_squash_merge     = true  # Allow squash and merge commits on pull requests - Recommended
+    allow_update_branch    = true  # Allow updating source branch on pull requests
     delete_branch_on_merge = false
-    has_discussions = false # Enable discussions in project's repository
-    has_wiki = false # Enable wiki in project's repository
-  
+    has_discussions        = false # Enable discussions in project's repository
+    has_wiki               = false # Enable wiki in project's repository
+
     admins = [
       "clintonb",
     ]
@@ -702,14 +702,14 @@ repositories = {
 
   "django-push-notifications" = {
     description = "Send push notifications to mobile devices through GCM or APNS in Django."
-  
-    allow_merge_commit = true # Allow merge commits on pull requests
-    allow_rebase_merge = true # Allow rebase and merge commits on pull requests
-    allow_squash_merge = true # Allow squash and merge commits on pull requests - Recommended
-    allow_update_branch = true # Allow updating source branch on pull requests
-    has_discussions = false # Enable discussions in project's repository
-    has_wiki = true # Enable wiki in project's repository
-  
+
+    allow_merge_commit  = true  # Allow merge commits on pull requests
+    allow_rebase_merge  = true  # Allow rebase and merge commits on pull requests
+    allow_squash_merge  = true  # Allow squash and merge commits on pull requests - Recommended
+    allow_update_branch = true  # Allow updating source branch on pull requests
+    has_discussions     = false # Enable discussions in project's repository
+    has_wiki            = true  # Enable wiki in project's repository
+
     admins = [
       "JaeHyuckSa",
       "jamaalscarlett",
@@ -780,7 +780,7 @@ repositories = {
     has_wiki               = false
     delete_branch_on_merge = false
 
-   # Docs are published from the gh-pages branch
+    # Docs are published from the gh-pages branch
     pages = {
       build_type = "legacy"
       source = {
@@ -850,6 +850,24 @@ repositories = {
     admins = [
       "aleksihakli",
       "mgrdcm",
+    ]
+    committers = []
+    members    = []
+  }
+
+  "django-dbtemplates" = {
+    description  = "Django template loader for database stored templates with extensible cache backend"
+    homepage_url = "django-dbtemplates.readthedocs.io"
+
+    allow_merge_commit  = false
+    allow_rebase_merge  = true
+    allow_squash_merge  = true
+    allow_update_branch = true
+    has_discussions     = false
+    has_wiki            = false
+
+    admins = [
+      "kviktor",
     ]
     committers = []
     members    = []

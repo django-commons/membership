@@ -76,6 +76,7 @@ members = [
   "claudep",
   "clintonb",
   "codingjoe",
+  "Coolcoder310",
   "danmoz",
   "davidt",
   "DavidVadnais",

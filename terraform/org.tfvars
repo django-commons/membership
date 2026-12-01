@@ -54,6 +54,7 @@ members = [
   "andoriyaprashant",
   "Andrew-Chen-Wang",
   "andruten",
+  "ankitpopli1891",
   "asherf",
   "Ashish8329",
   "atanioyinbunua",

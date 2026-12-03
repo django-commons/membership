@@ -81,6 +81,7 @@ members = [
   "davidt",
   "DavidVadnais",
   "ddabble",
+  "DenisHuber0988",
   "derblub",
   "deronnax",
   "devatbosch",

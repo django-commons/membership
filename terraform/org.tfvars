@@ -178,6 +178,7 @@ members = [
   "pfouque",
   "priyapahwa",
   "radomir-mijovic",
+  "RaphaelApeh",
   "RealOrangeOne",
   "riconnon",
   "rptmat57",

@@ -71,6 +71,13 @@ people that are on `@django-commons/<project>-committers`.
 These are distinct from the organization-wide teams, `@django-commons/admins` and
 `@django-commons/super-admins`, which administer Django Commons as a whole.
 
+Two more organization-wide teams exist so groups of people can be reached in one place. Their
+membership is kept up to date automatically and grants no repository permissions:
+
+- `@django-commons/dc-all-members` contains every member of the organization.
+- `@django-commons/dc-project-admins` contains everyone who is on at least one
+  `@django-commons/<project>-admins` team.
+
 ### Who can work on a project?
 
 Anyone can fork any project and work on any issue. All projects within Django Commons are community

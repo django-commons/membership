@@ -121,6 +121,7 @@ def build_projects() -> list[dict]:
 
 def main() -> int:
     projects = build_projects()
+    OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     OUTPUT.write_text(json.dumps({"projects": projects}, indent=2) + "\n")
     print(f"Wrote {len(projects)} projects to {OUTPUT.relative_to(REPO_ROOT)}")
     return 0

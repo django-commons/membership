@@ -197,6 +197,7 @@ members = [
   "stereodamage",
   "Stormheg",
   "sureshvv",
+  "swastiktawate",
   "testSchilling",
   "thibaudcolas",
   "ticosax",

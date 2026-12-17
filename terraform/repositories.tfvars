@@ -332,6 +332,26 @@ repositories = {
     members = []
   }
 
+  "django-silk" = {
+    description                 = "Silky smooth profiling for Django"
+    topics                      = ["debug-toolbar", "debugging", "developer-tools", "django", "django-middleware", "middleware", "monitoring", "optimization", "performance", "performance-monitoring", "profiling", "queries", "request-tracking", "sql", "sql-profiler"]
+  
+    allow_merge_commit          = true # Allow merge commits on pull requests
+    allow_rebase_merge          = true # Allow rebase and merge commits on pull requests
+    allow_squash_merge          = true # Allow squash and merge commits on pull requests - Recommended
+    allow_update_branch         = true # Allow updating source branch on pull requests
+    has_discussions             = false # Enable discussions in project's repository
+    has_wiki                    = false # Enable wiki in project's repository
+    admins = [
+      "albertyw",
+    ]
+    committers = [
+      "2ykwang",
+      "nschlemm",
+      "ulgens",
+    ]
+  }
+
   "django-simple-history" = {
     description         = "Store model history and view/revert changes from admin site."
     homepage_url        = "https://django-simple-history.readthedocs.org"

@@ -158,6 +158,7 @@ members = [
   "Mogost",
   "mounirmesselmeni",
   "MrCordeiro",
+  "Muhanndi",
   "mzemlickis",
   "nanorepublica",
   "Nathan-Bransby-NMT",

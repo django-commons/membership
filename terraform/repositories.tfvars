@@ -342,6 +342,16 @@ repositories = {
     allow_update_branch         = true # Allow updating source branch on pull requests
     has_discussions             = false # Enable discussions in project's repository
     has_wiki                    = false # Enable wiki in project's repository
+
+    # Docs are published from the gh-pages branch
+    pages = {
+      build_type = "legacy"
+      source = {
+        branch = "gh-pages"
+        path   = "/"
+      }
+    }
+
     admins = [
       "albertyw",
     ]

@@ -143,6 +143,7 @@ members = [
   "louzt",
   "luiscontrerasdo",
   "M97Chahboun",
+  "MaciejZiel",
   "manelclos",
   "marcosalvesdev",
   "matthiask",

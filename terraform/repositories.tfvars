@@ -203,6 +203,7 @@ repositories = {
       "tim-schilling",
     ]
     committers = [
+      "codingjoe",
       "elineda",
       "federicobond",
       "salty-ivy",

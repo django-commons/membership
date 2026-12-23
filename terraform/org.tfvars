@@ -144,6 +144,7 @@ members = [
   "luiscontrerasdo",
   "M97Chahboun",
   "MaciejZiel",
+  "Madhvansh",
   "manelclos",
   "marcosalvesdev",
   "matthiask",

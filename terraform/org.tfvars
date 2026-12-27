@@ -144,6 +144,7 @@ members = [
   "lorenzomorandini",
   "louzt",
   "luiscontrerasdo",
+  "lykhvar",
   "M97Chahboun",
   "MaciejZiel",
   "Madhvansh",

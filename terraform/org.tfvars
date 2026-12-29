@@ -89,6 +89,7 @@ members = [
   "derblub",
   "deronnax",
   "devatbosch",
+  "develoters",
   "dgravitate",
   "DhavalGojiya",
   "dmpayton",

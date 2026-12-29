@@ -16,6 +16,7 @@ super_admins = [
 
 # Design members
 designers = [
+  "Aeriss99",
   "akshayvinchurkar",
   "Daksh777",
   "derblub",
@@ -48,6 +49,7 @@ members = [
   "aayardev",
   "adamghill",
   "adRn-s",
+  "Aeriss99",
   "akshayvinchurkar",
   "albertyw",
   "aleksihakli",

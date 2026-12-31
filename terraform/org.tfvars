@@ -190,6 +190,7 @@ members = [
   "radomir-mijovic",
   "RaphaelApeh",
   "RealOrangeOne",
+  "rejuls",
   "riconnon",
   "rptmat57",
   "rtpg",

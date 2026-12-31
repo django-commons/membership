@@ -211,6 +211,7 @@ members = [
   "sureshvv",
   "swastiktawate",
   "testSchilling",
+  "thesayfulla",
   "thibaudcolas",
   "ticosax",
   "TimothyMalahy",

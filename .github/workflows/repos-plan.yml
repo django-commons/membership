@@ -44,7 +44,6 @@ jobs:
   repos-plan-changes:
     name: "Plan org-repositories changes and list them in a PR"
     runs-on: ubuntu-latest
-    needs: ["format-terraform-code"]
     environment: production
     permissions:
       pull-requests: write  # Required to post terraform plan comments

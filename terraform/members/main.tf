@@ -16,6 +16,13 @@ terraform {
 provider "github" {
   owner = "django-commons"
   token = var.github_token
+
+  # By default the provider sends one request at a time and waits a second after
+  # each write. It counts every GraphQL query as a write, so some reads
+  # wait too. If GitHub starts rate limiting these runs, set a lower
+  # parallelism in the workflows or remove parallel_requests.
+  parallel_requests = true
+  write_delay_ms    = 100
 }
 
 

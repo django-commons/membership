@@ -124,25 +124,34 @@ def strip_private_items(text: str) -> str:
     """Drop any list item tagged [private] (case-insensitive), along
     with its nested sub-items, so it never reaches the public notes.
 
-    Must run after reindent_lists(), which normalizes nesting to a
-    consistent 4-spaces-per-level so "nested under it" can be
-    determined by indentation depth alone.
+    Must run on html2text's raw output, before any whitespace cleanup.
+    There, list items (bulleted or numbered) are always indented, an
+    empty line ends an item's text, and a line break inside an item
+    (Shift+Enter in Google Docs) continues it on an unindented line.
     """
-    item_re = re.compile(r"^( *)-\s(.*)$")
+    item_re = re.compile(r"^( +)(?:\*|\d+\.)\s(.*)$")
     private_re = re.compile(r"\[private\]", re.IGNORECASE)
 
     out = []
     drop_indent = None  # while set, drop anything indented deeper than this
+    in_item_text = False  # whether we're still inside a dropped item's own text
     for line in text.split("\n"):
         m = item_re.match(line)
 
         if drop_indent is not None:
-            if line.strip() == "" or (m and len(m.group(1)) > drop_indent):
+            if line == "":
+                in_item_text = False
+                continue
+            if m and len(m.group(1)) > drop_indent:
+                in_item_text = True
+                continue
+            if not m and in_item_text:
                 continue
             drop_indent = None  # subtree ended; fall through and handle this line normally
 
         if m and private_re.search(m.group(2)):
             drop_indent = len(m.group(1))
+            in_item_text = True
             continue
 
         if not m and private_re.search(line):
@@ -252,6 +261,7 @@ def main() -> None:
     h.unicode_snob = True
     md = h.handle(raw_html)
 
+    md = strip_private_items(md)
     md = re.sub(r"(?m)^(\s*[-*] .*?) \\- ", r"\1 - ", md)  # unescape "word \- word"
     md = re.sub(r"\[\s+([^\]]*)\]\(", r"[\1](", md)  # stray space html2text adds after a <del>
     md = md.replace("\xa0", " ")  # non-breaking spaces from &nbsp;
@@ -259,7 +269,6 @@ def main() -> None:
     md = re.sub(r"\n{3,}", "\n\n", md)  # collapse blank-line runs
     md = strip_embedded_images(md)
     md = reindent_lists(md)
-    md = strip_private_items(md)
     md = tighten_lists(md)
     md = extract_frontmatter(md)
 

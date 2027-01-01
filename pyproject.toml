@@ -5,7 +5,7 @@ version = "0"
 requires-python = ">=3.12"
 
 [dependency-groups]
-dev = ["pytest>=9.2"]
+dev = ["html2text", "pytest>=9.2", "pyyaml"]
 
 [tool.uv]
 package = false
